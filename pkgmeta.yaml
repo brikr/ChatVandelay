@@ -1,0 +1,8 @@
+package-as: ChatVandelay
+
+enable-nolib-creation: no
+
+ignore:
+  - scripts
+  - README.md
+  - pkgmeta.yaml
